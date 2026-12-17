@@ -53,7 +53,7 @@ The application follows a layered architecture:
 
 The application uses PostgreSQL.
 
-Create a PostgreSQL database named `devconnecta` (or update the database URL to match your database).
+Create a PostgreSQL database named `devconnecta`
 
 Configure the following environment variables:
 
@@ -75,8 +75,7 @@ Do not commit database passwords or other credentials to the repository.
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/sarikacoder-art/DevConnect-SpringBoot-Lab1.git
-cd DevConnect-SpringBoot-Lab1
+git clone https://github.com/sarthakm008/DevConnect-SpringBoot
 ```
 
 2. Configure PostgreSQL and create the database.
